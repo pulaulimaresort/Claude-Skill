@@ -6,7 +6,7 @@ scripts and references) that Claude can load on demand.
 
 Skills are organised under [`skills/`](skills/), namespaced by their source
 repository so provenance and licenses stay intact. See [`INDEX.md`](INDEX.md)
-for an auto-generated catalog of all **936 skills**.
+for an auto-generated catalog of all **937 skills**.
 
 ## Sources
 
@@ -16,6 +16,7 @@ for an auto-generated catalog of all **936 skills**.
 | [`skills/marketingskills`](skills/marketingskills) | 43 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT |
 | [`skills/remotion`](skills/remotion) | 19 | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | see repo |
 | [`skills/ui-ux-pro-max`](skills/ui-ux-pro-max) | 7 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | see repo |
+| [`skills/graphify`](skills/graphify) | 1 | [safishamsi/graphify](https://github.com/safishamsi/graphify) | MIT |
 | [`skills/banana-claude`](skills/banana-claude) | 1 | [AgriciDaniel/banana-claude](https://github.com/AgriciDaniel/banana-claude) | MIT |
 | [`skills/humanizer`](skills/humanizer) | 1 | [blader/humanizer](https://github.com/blader/humanizer) | see repo |
 | [`skills/context-engineering`](skills/context-engineering) | 1 | [coleam00/context-engineering-intro](https://github.com/coleam00/context-engineering-intro) | see repo |

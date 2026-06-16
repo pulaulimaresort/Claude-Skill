@@ -889,6 +889,12 @@ _Reference/catalog material — no SKILL.md files. See its folder._
 |---|---|
 | [`build-with-agent-team`](skills/context-engineering/use-cases/build-with-agent-team/SKILL.md) | Build a project using Claude Code Agent Teams with tmux split panes. Takes a plan document path and optional team size. Use when you want multiple agents col... |
 
+## graphify (1 skills)
+
+| Skill | Description |
+|---|---|
+| [`graphify`](skills/graphify/graphify/skill.md) | Use for any question about a codebase, its architecture, file relationships, or project content — especially when graphify-out/ exists, where the question sh... |
+
 ## humanizer (1 skills)
 
 | Skill | Description |
